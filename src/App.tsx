@@ -1,0 +1,20 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+import { Navbar, Hero, Services, Contact, Footer } from './components/Landing';
+
+export default function App() {
+  return (
+    <div className="min-h-screen">
+      <Navbar />
+      <Hero />
+      <Services />
+      <Contact />
+      <Footer />
+    </div>
+  );
+}
+
+

@@ -1,0 +1,6 @@
+{
+  "name": "Petram",
+  "description": "Soluciones integrales de infraestructura, logística de bodegaje y arquitectura en Costa Rica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
