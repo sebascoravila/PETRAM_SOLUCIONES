@@ -1,6 +1,6 @@
 {
   "name": "Petram",
-  "description": "Soluciones integrales de infraestructura, logística de bodegaje y arquitectura en Costa Rica.",
+  "description": "Administración y optimización inteligente de activos inmobiliarios en Costa Rica, combinando Property Management y tecnología PropTech.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

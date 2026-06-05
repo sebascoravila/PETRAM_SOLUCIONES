@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Navbar, Hero, Services, Contact, Footer } from './components/Landing';
+import { Navbar, Hero, Services, Manifesto, Contact, Footer } from './components/Landing';
 
 export default function App() {
   return (
@@ -11,6 +11,7 @@ export default function App() {
       <Navbar />
       <Hero />
       <Services />
+      <Manifesto />
       <Contact />
       <Footer />
     </div>

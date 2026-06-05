@@ -9,7 +9,7 @@ export function Logo({ light = false }) {
         PETRAM<span className="font-bold">.</span>
       </span>
       <span className={`text-[8px] font-bold tracking-[0.3em] mt-1 ${light ? 'text-stone-400' : 'text-stone-950'}`}>
-        SOLUCIONES INTEGRALES
+        GESTIÓN DE ACTIVOS
       </span>
     </div>
   );
@@ -20,6 +20,7 @@ export function Navbar() {
 
   const navItems = [
     { name: 'Servicios', href: '#services' },
+    { name: 'Manifiesto', href: '#manifesto' },
     { name: 'Contacto', href: '#contact' },
   ];
 
@@ -98,25 +99,25 @@ export function Hero() {
 
           <div className="flex items-center justify-center space-x-3 mb-10">
             <div className="w-2 h-2 bg-brand-green" />
-            <p className="uppercase-meta !mb-0 tracking-[0.4em] text-[10px]">Soluciones Integrales en Infraestructura</p>
+            <p className="uppercase-meta !mb-0 tracking-[0.4em] text-[10px]">Gestión Inteligente de Activos Inmobiliarios</p>
             <div className="w-2 h-2 bg-brand-green" />
           </div>
           
           <h1 className="text-7xl sm:text-9xl md:text-[11rem] leading-[0.75] font-light tracking-tighter italic mb-12">
             Petram<span className="text-brand-green">.</span><br/>
-            <span className="not-italic font-normal">Solidez</span>
+            <span className="not-italic font-normal">Patrimonio</span>
           </h1>
           
           <div className="max-w-2xl mx-auto space-y-8 flex flex-col items-center">
             <p className="text-lg md:text-xl leading-relaxed text-stone-600 font-medium font-serif max-w-xl">
-              Su socio estratégico en logística de bodegaje, infraestructura técnica y soluciones arquitectónicas. Facilitamos el crecimiento de su proyecto con visión integral.
+              Más que mantenimiento. Gestión moderna apoyada en datos, tecnología y procesos eficientes para proteger y hacer crecer el valor de sus activos inmobiliarios.
             </p>
             
             <div className="flex flex-wrap justify-center gap-3">
-              <span className="px-5 py-2 border border-brand-green/30 text-[9px] uppercase tracking-widest font-bold text-stone-500 bg-stone-50/50">Construcción</span>
-              <span className="px-5 py-2 border border-brand-green/30 text-[9px] uppercase tracking-widest font-bold text-stone-500 bg-stone-50/50">Logística</span>
-              <span className="px-5 py-2 border border-brand-green/30 text-[9px] uppercase tracking-widest font-bold text-stone-500 bg-stone-50/50">Arquitectura</span>
-              <span className="px-5 py-2 border border-brand-green/30 text-[9px] uppercase tracking-widest font-bold text-stone-500 bg-stone-50/50">Fabricación</span>
+              <span className="px-5 py-2 border border-brand-green/30 text-[9px] uppercase tracking-widest font-bold text-stone-500 bg-stone-50/50">Property Management</span>
+              <span className="px-5 py-2 border border-brand-green/30 text-[9px] uppercase tracking-widest font-bold text-stone-500 bg-stone-50/50">PropTech SaaS</span>
+              <span className="px-5 py-2 border border-brand-green/30 text-[9px] uppercase tracking-widest font-bold text-stone-500 bg-stone-50/50">Optimización</span>
+              <span className="px-5 py-2 border border-brand-green/30 text-[9px] uppercase tracking-widest font-bold text-stone-500 bg-stone-50/50">Administración</span>
             </div>
           </div>
           
@@ -140,14 +141,14 @@ export function Hero() {
               <span className="block text-[32px] font-light leading-none tracking-tighter italic">100%</span>
               <div className="w-1 h-1 bg-brand-green rounded-full" />
             </div>
-            <span className="text-[8px] uppercase tracking-widest font-bold opacity-40">Compromiso en Campo</span>
+            <span className="text-[8px] uppercase tracking-widest font-bold opacity-40">Transparencia en Reportes</span>
           </div>
           <div className="text-stone-900 text-left">
             <div className="flex items-baseline space-x-2">
-              <span className="block text-[32px] font-light leading-none tracking-tighter italic">24/7</span>
+              <span className="block text-[32px] font-light leading-none tracking-tighter italic">0%</span>
               <div className="w-1 h-1 bg-brand-green rounded-full" />
             </div>
-            <span className="text-[8px] uppercase tracking-widest font-bold opacity-40">Respuesta Ágil</span>
+            <span className="text-[8px] uppercase tracking-widest font-bold opacity-40">Preocupaciones del Cliente</span>
           </div>
         </div>
 
@@ -166,20 +167,20 @@ export function Hero() {
 
 export function Services() {
   const services = [
-    { title: "Arquitectura y Diseño", desc: "Diseño conceptual, planos constructivos y análisis técnico de terrenos para asegurar la viabilidad de su obra.", id: "01" },
-    { title: "Construcción y Obra", desc: "Ejecución de proyectos de infraestructura, obra gris y remodelaciones profesionales con altos estándares.", id: "02" },
-    { title: "Logística de Bodegaje", desc: "Arriendo y sub-arriendo de bodegas para almacenamiento comercial e industrial con gestión inteligente.", id: "03" },
-    { title: "Fabricación de Estructuras", desc: "Desarrollo y montaje de estructuras metálicas y elementos industriales para proyectos de gran escala.", id: "04" },
-    { title: "Mantenimiento Integral", desc: "Preservación y mejora de activos comerciales a través de servicios preventivos y correctivos.", id: "05" },
-    { title: "Alisto de Terrenos", desc: "Preparación técnica: movimiento de tierras, nivelación y trazado estratégico previo a la construcción.", id: "06" }
+    { title: "Administración Patrimonial", desc: "Property Management integral para casas de renta, apartamentos, locales comerciales y complejos de bodegas. Gestionamos el día a día operativo con excelencia.", id: "01" },
+    { title: "Arriendo y Subarriendo", desc: "Especialistas en bodegas, naves industriales y terrenos en arrendamiento. Optimizamos tasas de ocupación para asegurar la mayor plusvalía y rendimientos.", id: "02" },
+    { title: "Tecnología PropTech", desc: "Desarrollo de soluciones SaaS a la medida para la administración de activos, control en tiempo real, cobro de alquileres y automatización de procesos.", id: "03" },
+    { title: "Análisis de Obras y Terrenos", desc: "Arduos análisis técnicos, auditorías de construcciones existentes y estudios de viabilidad en terrenos para mitigar riesgos antes de su inversión.", id: "04" },
+    { title: "Arquitectura y Construcción", desc: "Conceptualización espacial, planos constructivos y supervisión técnica en obras de remodelación e infraestructura con los más altos estándares.", id: "05" },
+    { title: "Estructuras y Mantenimiento", desc: "Facilitamos la fabricación de estructuras industriales a medida e implementamos planes preventivos rigurosos respaldados por datos para evitar incidencias.", id: "06" }
   ];
 
   return (
     <section id="services" className="bg-stone-50 py-24 sm:py-32 border-b border-stone-300">
       <div className="max-w-7xl mx-auto px-6 sm:px-12 grid grid-cols-1 lg:grid-cols-4 gap-16">
         <div className="lg:col-span-1">
-          <span className="uppercase-meta border-b border-stone-300 pb-4 block mb-8 underline underline-offset-8">01 Servicios</span>
-          <h2 className="text-4xl font-light tracking-tighter italic leading-none text-stone-900">Soluciones <br />Integrales</h2>
+          <span className="uppercase-meta border-b border-stone-300 pb-4 block mb-8 underline underline-offset-8">01 Soluciones</span>
+          <h2 className="text-4xl font-light tracking-tighter italic leading-none text-stone-900">Optimización <br />y Gestión <br />Inmobiliaria</h2>
         </div>
         <div className="lg:col-span-3 grid md:grid-cols-3 gap-y-12 gap-x-12 sm:gap-px md:bg-stone-300 md:border md:border-stone-300">
           {services.map((s) => (
@@ -195,12 +196,60 @@ export function Services() {
   );
 }
 
+export function Manifesto() {
+  return (
+    <section id="manifesto" className="bg-stone-100 py-24 sm:py-32 border-b border-stone-300">
+      <div className="max-w-7xl mx-auto px-6 sm:px-12 grid grid-cols-1 lg:grid-cols-4 gap-16">
+        <div className="lg:col-span-1">
+          <span className="uppercase-meta border-b border-stone-300 pb-4 block mb-8 underline underline-offset-8">02 Manifiesto</span>
+          <h2 className="text-4xl font-light tracking-tighter italic leading-none text-stone-900">Nuestra <br />Visión y <br />Propósito</h2>
+        </div>
+        <div className="lg:col-span-3 max-w-3xl">
+          <div className="space-y-6 text-stone-700 text-sm md:text-base leading-relaxed font-serif">
+            <p className="font-sans font-bold text-stone-900 text-lg md:text-xl border-l-[3px] border-brand-green pl-4 italic">
+              "Más que mantenimiento. Gestión inteligente para proteger y hacer crecer el valor de los activos inmobiliarios."
+            </p>
+            <p>
+              A lo largo de los años, trabajando cerca de propietarios, inversionistas y desarrolladores, entendí que adquirir un inmueble es solo una parte de la ecuación. El verdadero desafío está en administrarlo eficientemente, proteger su valor y maximizar su rentabilidad a lo largo del tiempo.
+            </p>
+            <p>
+              He visto cómo propietarios, empresas familiares y grupos de inversión destinan gran parte de su tiempo a coordinar mantenimientos, atender incidencias, gestionar proveedores y tomar decisiones operativas que los alejan de enfocarse en el crecimiento de su patrimonio. Fue precisamente de esa necesidad que nació <strong>PETRAM Costa Rica</strong>.
+            </p>
+            <p>
+              PETRAM es una empresa enfocada en la administración y optimización de activos inmobiliarios. Trabajamos con propietarios y administradores de casas para renta, apartamentos, locales comerciales, terrenos en arrendamiento y complejos de bodegas, ayudándoles a proteger sus inversiones y mejorar su desempeño.
+            </p>
+            <p>
+              Nuestra propuesta de valor va más allá del mantenimiento preventivo y correctivo. También desarrollamos soluciones SaaS a la medida para la gestión de activos inmobiliarios, brindamos servicios de administración patrimonial de inmuebles y asesoramos a nuestros clientes en la identificación de oportunidades para aumentar la rentabilidad, optimizar costos operativos y mejorar la experiencia de sus arrendatarios.
+            </p>
+            <p>
+              Creemos que la administración inmobiliaria moderna debe apoyarse en datos, tecnología y procesos eficientes para tomar mejores decisiones y generar más valor.
+            </p>
+            <p className="font-sans text-xs uppercase tracking-widest text-stone-400 font-bold mt-4">
+              Hoy nos emociona compartir oficialmente el lanzamiento de PETRAM Costa Rica. Estamos convencidos de que existe una gran oportunidad para transformar la forma en que se administran y operan los activos inmobiliarios en nuestro país.
+            </p>
+          </div>
+          
+          <div className="mt-12 pt-8 border-t border-stone-200 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div>
+              <h4 className="text-xs uppercase tracking-widest font-bold text-stone-900 mb-1 italic">Sebastian Corrales</h4>
+              <p className="text-[10px] uppercase tracking-[0.2em] text-brand-green font-bold">Coordinador General — PETRAM Costa Rica</p>
+            </div>
+            <div className="flex flex-wrap gap-x-3 gap-y-1 text-[8px] font-bold uppercase tracking-wider text-stone-400">
+              <span>#PropertyManagement</span> • <span>#PropTech</span> • <span>#SaaS</span> • <span>#InversionInmobiliaria</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function Contact() {
   return (
     <section id="contact" className="py-32 bg-stone-200 flex items-center justify-center">
       <div className="max-w-4xl w-full mx-auto px-6 text-center">
-        <span className="uppercase-meta mb-8 block">02 Contacto</span>
-        <h2 className="text-5xl sm:text-8xl font-light tracking-tighter mb-12 italic">Construyamos <br /> <span className="not-italic font-normal">algo permanente</span></h2>
+        <span className="uppercase-meta mb-8 block">03 Contacto</span>
+        <h2 className="text-5xl sm:text-8xl font-light tracking-tighter mb-12 italic">Optimice su <br /> <span className="not-italic font-normal">patrimonio hoy</span></h2>
         
         <div className="flex justify-center mt-24">
           <div className="max-w-md w-full border border-stone-300 p-12 bg-white flex flex-col justify-between aspect-square brutalist-shadow text-left">
@@ -235,13 +284,14 @@ export function Footer() {
   return (
     <footer className="h-auto md:h-48 border-t border-stone-300 grid grid-cols-1 md:grid-cols-4 bg-white text-stone-900">
       <div className="border-b md:border-b-0 md:border-r border-stone-200 p-8 flex flex-col justify-center">
-        <span className="text-[9px] uppercase tracking-widest text-stone-400 block mb-3 font-bold underline underline-offset-4 tracking-widest">01 Petram.</span>
-        <p className="text-[11px] font-medium leading-relaxed opacity-60">Especialistas en mantenimiento, remodelación y alisto de terrenos en Costa Rica.</p>
+        <span className="text-[9px] uppercase tracking-widest text-stone-400 block mb-3 font-bold underline underline-offset-4">01 Petram.</span>
+        <p className="text-[11px] font-medium leading-relaxed opacity-60">Gestión inteligente para proteger y hacer crecer el valor de los activos inmobiliarios mediante datos, software de gestión y procesos eficientes.</p>
       </div>
       <div className="border-b md:border-b-0 md:border-r border-stone-200 p-8 flex flex-col justify-center">
         <span className="text-[9px] uppercase tracking-widest text-stone-400 block mb-3 font-bold">02 Enlaces Rápidos</span>
         <ul className="text-[11px] space-y-1 font-bold uppercase tracking-wider">
           <li><a href="#services" className="hover:opacity-50">Servicios</a></li>
+          <li><a href="#manifesto" className="hover:opacity-50">Manifiesto</a></li>
           <li><a href="#contact" className="hover:opacity-50">Contacto</a></li>
         </ul>
       </div>
